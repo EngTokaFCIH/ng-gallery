@@ -1,1 +1,12 @@
 /* You can add global styles to this file, and also import other style files */
+
+
+@use "bootstrap/scss/bootstrap" as *;
+
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+
+
+body{
+    background-color: #feeeb8;
+    color: #29251f;
+}
